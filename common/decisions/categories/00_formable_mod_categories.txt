@@ -1,8 +1,15 @@
 formable_nations_mod_category = {
 	icon = formable_nations_abyssinia
 	priority = 5
-	
-	formable_abyssinia_category = {
+    visible = {
+        NOT = {
+            has_global_flag = form_unavailable
+        }
+    }
+}
+
+formable_abyssinia_category = {
+	icon = formable_nations_abyssinia
 	visible = {
 		NOT = { has_global_flag = rt56rp_formables_disabled_gflag }
 		has_country_flag = display_formable_requirements_cflag
@@ -77,11 +84,13 @@ formable_nations_mod_category = {
             state = 641
             state = 775
             state = 629
+            state = 1391
             state = 630
             state = 727
+            state = 1389
+            state = 1390
             state = 642
             state = 643
             }
        }
    }
-}

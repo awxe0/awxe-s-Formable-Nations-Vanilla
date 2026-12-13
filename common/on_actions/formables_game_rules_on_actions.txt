@@ -46,6 +46,17 @@ on_actions = {
                 clr_global_flag = unform_available
             }
 
+            # 5. Check Formables Rule
+            if = {
+                limit = { 
+                    has_game_rule = { rule = allow_formables option = NO } 
+                }
+                set_global_flag = form_unavailable
+            }
+            else = {
+                clr_global_flag = form_unavailable
+            }
+
         } # end effect
     } # end on_startup
 } # end on_actions
