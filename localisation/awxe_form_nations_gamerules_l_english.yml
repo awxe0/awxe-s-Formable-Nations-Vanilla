@@ -27,7 +27,7 @@ l_english:
  RULE_OPTION_ALLOW_MULTIPLE_FORMABLES_YES_DESC:0 "Enabling this rule will allow You to unform formables."
  RULE_OPTION_ALLOW_MULTIPLE_FORMABLES_NO_DESC:0 "Enabling this rule will NOT allow You to unform formables."
 
- allow_all_formables:0 "Allow Formables"
+ allow_formables:0 "Allow Formables"
 
  RULE_OPTION_ALLOW_FORMABLES_YES_DESC:0 "Enabling this rule will enable Formables."
  RULE_OPTION_ALLOW_FORMABLES_NO_DESC:0 "Enabling this rule will disable Formables."
